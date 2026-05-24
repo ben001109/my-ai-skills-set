@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d98682d8-f2f2-49a6-b30d-5f92c3601862",
+  "path": "dungeon-fighter-online-automation",
+  "path_key": "dungeon-fighter-online-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/dungeon-fighter-online-automation",
+    "branch": null
+  }
+}

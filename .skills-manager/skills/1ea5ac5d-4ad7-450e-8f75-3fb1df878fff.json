@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1ea5ac5d-4ad7-450e-8f75-3fb1df878fff",
+  "path": "alttext-ai-automation",
+  "path_key": "alttext-ai-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/alttext-ai-automation",
+    "branch": null
+  }
+}

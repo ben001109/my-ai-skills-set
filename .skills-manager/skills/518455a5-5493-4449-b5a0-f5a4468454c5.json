@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "518455a5-5493-4449-b5a0-f5a4468454c5",
+  "path": "extracta-ai-automation",
+  "path_key": "extracta-ai-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/extracta-ai-automation",
+    "branch": null
+  }
+}

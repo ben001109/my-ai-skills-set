@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4c3d51c1-5be9-4f1b-adf6-83da80faecff",
+  "path": "docugenerate-automation",
+  "path_key": "docugenerate-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/docugenerate-automation",
+    "branch": null
+  }
+}

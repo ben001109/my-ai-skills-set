@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f4bc85cf-a87b-4ba5-86ec-7e4fd87b3a33",
+  "path": "aivoov-automation",
+  "path_key": "aivoov-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/aivoov-automation",
+    "branch": null
+  }
+}

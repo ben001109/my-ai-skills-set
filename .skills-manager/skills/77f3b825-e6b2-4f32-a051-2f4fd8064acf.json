@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "77f3b825-e6b2-4f32-a051-2f4fd8064acf",
+  "path": "all-images-ai-automation",
+  "path_key": "all-images-ai-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/all-images-ai-automation",
+    "branch": null
+  }
+}

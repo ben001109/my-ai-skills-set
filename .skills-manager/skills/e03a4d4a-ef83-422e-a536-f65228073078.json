@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e03a4d4a-ef83-422e-a536-f65228073078",
+  "path": "appcircle-automation",
+  "path_key": "appcircle-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/appcircle-automation",
+    "branch": null
+  }
+}

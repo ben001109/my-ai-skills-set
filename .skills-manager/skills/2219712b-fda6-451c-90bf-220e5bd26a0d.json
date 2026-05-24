@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2219712b-fda6-451c-90bf-220e5bd26a0d",
+  "path": "enginemailer-automation",
+  "path_key": "enginemailer-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/enginemailer-automation",
+    "branch": null
+  }
+}

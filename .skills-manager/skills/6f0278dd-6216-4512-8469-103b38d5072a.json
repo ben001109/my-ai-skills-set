@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6f0278dd-6216-4512-8469-103b38d5072a",
+  "path": "geocodio-automation",
+  "path_key": "geocodio-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/geocodio-automation",
+    "branch": null
+  }
+}

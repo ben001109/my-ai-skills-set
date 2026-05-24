@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8c8d2449-cad0-4efb-94e8-447557365e69",
+  "path": "affinity-automation",
+  "path_key": "affinity-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/affinity-automation",
+    "branch": null
+  }
+}

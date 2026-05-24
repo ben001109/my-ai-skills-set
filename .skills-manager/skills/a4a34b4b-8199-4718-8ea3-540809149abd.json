@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a4a34b4b-8199-4718-8ea3-540809149abd",
+  "path": "-2chat-automation",
+  "path_key": "-2chat-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/-2chat-automation",
+    "branch": null
+  }
+}

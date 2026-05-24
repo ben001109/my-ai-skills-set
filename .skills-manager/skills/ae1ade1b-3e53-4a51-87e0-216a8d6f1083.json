@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ae1ade1b-3e53-4a51-87e0-216a8d6f1083",
+  "path": "formsite-automation",
+  "path_key": "formsite-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/formsite-automation",
+    "branch": null
+  }
+}

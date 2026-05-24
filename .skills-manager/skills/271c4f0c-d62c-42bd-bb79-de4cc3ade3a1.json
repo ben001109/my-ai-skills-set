@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "271c4f0c-d62c-42bd-bb79-de4cc3ade3a1",
+  "path": "backendless-automation",
+  "path_key": "backendless-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/backendless-automation",
+    "branch": null
+  }
+}

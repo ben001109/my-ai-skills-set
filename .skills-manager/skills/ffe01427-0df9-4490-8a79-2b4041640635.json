@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ffe01427-0df9-4490-8a79-2b4041640635",
+  "path": "coupa-automation",
+  "path_key": "coupa-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/coupa-automation",
+    "branch": null
+  }
+}

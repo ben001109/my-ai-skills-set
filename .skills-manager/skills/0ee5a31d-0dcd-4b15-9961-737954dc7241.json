@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0ee5a31d-0dcd-4b15-9961-737954dc7241",
+  "path": "dovetail-automation",
+  "path_key": "dovetail-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/dovetail-automation",
+    "branch": null
+  }
+}

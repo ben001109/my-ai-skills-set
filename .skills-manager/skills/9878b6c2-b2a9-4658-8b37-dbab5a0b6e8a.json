@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9878b6c2-b2a9-4658-8b37-dbab5a0b6e8a",
+  "path": "finage-automation",
+  "path_key": "finage-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/finage-automation",
+    "branch": null
+  }
+}

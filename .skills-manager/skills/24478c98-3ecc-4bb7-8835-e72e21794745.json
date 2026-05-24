@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "24478c98-3ecc-4bb7-8835-e72e21794745",
+  "path": "dialmycalls-automation",
+  "path_key": "dialmycalls-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/dialmycalls-automation",
+    "branch": null
+  }
+}

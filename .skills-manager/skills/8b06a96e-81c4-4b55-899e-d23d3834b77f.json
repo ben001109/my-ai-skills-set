@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8b06a96e-81c4-4b55-899e-d23d3834b77f",
+  "path": "college-football-data-automation",
+  "path_key": "college-football-data-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/college-football-data-automation",
+    "branch": null
+  }
+}

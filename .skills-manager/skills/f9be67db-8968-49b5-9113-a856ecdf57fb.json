@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f9be67db-8968-49b5-9113-a856ecdf57fb",
+  "path": "cardly-automation",
+  "path_key": "cardly-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/cardly-automation",
+    "branch": null
+  }
+}

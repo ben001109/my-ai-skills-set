@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "scenario_id": "aa77a1bd-a4a1-4453-80ac-5416b0c3d47f",
+  "skill_id": "9a034114-89b0-49c8-923a-4d3dae15ed0e",
+  "sort_order": 230,
+  "tools": {
+    "antigravity": true,
+    "claude_code": true,
+    "codex": true,
+    "gemini_cli": true,
+    "junie": true,
+    "openclaw": true,
+    "opencode": true
+  }
+}

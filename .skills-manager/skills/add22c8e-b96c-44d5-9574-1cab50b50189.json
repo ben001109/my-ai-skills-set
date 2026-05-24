@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "add22c8e-b96c-44d5-9574-1cab50b50189",
+  "path": "gan-ai-automation",
+  "path_key": "gan-ai-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/gan-ai-automation",
+    "branch": null
+  }
+}

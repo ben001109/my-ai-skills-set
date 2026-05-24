@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "91488ed9-bdf5-4998-83e0-f8f8bc329ee0",
+  "path": "datarobot-automation",
+  "path_key": "datarobot-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/datarobot-automation",
+    "branch": null
+  }
+}

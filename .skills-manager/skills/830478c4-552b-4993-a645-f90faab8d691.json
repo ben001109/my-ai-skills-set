@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "830478c4-552b-4993-a645-f90faab8d691",
+  "path": "api-ninjas-automation",
+  "path_key": "api-ninjas-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/api-ninjas-automation",
+    "branch": null
+  }
+}

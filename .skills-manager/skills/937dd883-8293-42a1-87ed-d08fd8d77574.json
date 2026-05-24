@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "937dd883-8293-42a1-87ed-d08fd8d77574",
+  "path": "evenium-automation",
+  "path_key": "evenium-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/evenium-automation",
+    "branch": null
+  }
+}

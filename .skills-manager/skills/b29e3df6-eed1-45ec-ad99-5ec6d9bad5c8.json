@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b29e3df6-eed1-45ec-ad99-5ec6d9bad5c8",
+  "path": "boloforms-automation",
+  "path_key": "boloforms-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/boloforms-automation",
+    "branch": null
+  }
+}

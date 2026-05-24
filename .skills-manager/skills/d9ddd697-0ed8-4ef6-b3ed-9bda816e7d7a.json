@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d9ddd697-0ed8-4ef6-b3ed-9bda816e7d7a",
+  "path": "dock-certs-automation",
+  "path_key": "dock-certs-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/dock-certs-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "534ffd72-44c5-4ba7-8a8a-80d886c8ad41",
+  "path": "brandfetch-automation",
+  "path_key": "brandfetch-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/brandfetch-automation",
+    "branch": null
+  }
+}

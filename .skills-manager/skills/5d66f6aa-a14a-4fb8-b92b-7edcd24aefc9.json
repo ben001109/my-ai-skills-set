@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5d66f6aa-a14a-4fb8-b92b-7edcd24aefc9",
+  "path": "bidsketch-automation",
+  "path_key": "bidsketch-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/bidsketch-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "deda6ebc-7c72-47f3-adaa-0abf3d81f5ff",
+  "path": "api-bible-automation",
+  "path_key": "api-bible-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/api-bible-automation",
+    "branch": null
+  }
+}

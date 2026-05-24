@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c140de31-ebca-41c3-b8e1-4036c4355e0a",
+  "path": "competitive-ads-extractor",
+  "path_key": "competitive-ads-extractor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "competitive-ads-extractor",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "82f6621e-0d9f-4c64-9552-9bd47df36a42",
+  "path": "fitbit-automation",
+  "path_key": "fitbit-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/fitbit-automation",
+    "branch": null
+  }
+}

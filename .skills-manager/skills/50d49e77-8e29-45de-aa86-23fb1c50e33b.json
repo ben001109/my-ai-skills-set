@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "50d49e77-8e29-45de-aa86-23fb1c50e33b",
+  "path": "blackbaud-automation",
+  "path_key": "blackbaud-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/blackbaud-automation",
+    "branch": null
+  }
+}

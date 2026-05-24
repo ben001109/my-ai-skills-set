@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b31e1c8b-685b-4635-873b-032e41572693",
+  "path": "docsumo-automation",
+  "path_key": "docsumo-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/docsumo-automation",
+    "branch": null
+  }
+}

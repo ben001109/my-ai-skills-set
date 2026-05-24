@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "40089aa6-ddfa-4df1-8c15-85f020bf8041",
+  "path": "Eventbrite Automation",
+  "path_key": "eventbrite automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/eventbrite-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d230b400-0610-4e78-829c-f1b9fb16af83",
+  "path": "dadata-ru-automation",
+  "path_key": "dadata-ru-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/dadata-ru-automation",
+    "branch": null
+  }
+}

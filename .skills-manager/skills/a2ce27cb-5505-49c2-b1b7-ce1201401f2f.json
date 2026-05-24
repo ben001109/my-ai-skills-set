@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a2ce27cb-5505-49c2-b1b7-ce1201401f2f",
+  "path": "accelo-automation",
+  "path_key": "accelo-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/accelo-automation",
+    "branch": null
+  }
+}

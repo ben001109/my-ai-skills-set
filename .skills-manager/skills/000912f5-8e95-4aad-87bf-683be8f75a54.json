@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "000912f5-8e95-4aad-87bf-683be8f75a54",
+  "path": "byteforms-automation",
+  "path_key": "byteforms-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/byteforms-automation",
+    "branch": null
+  }
+}

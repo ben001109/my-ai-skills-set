@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "43666fca-bcda-4f04-b654-15bc186da578",
+  "path": "doppler-marketing-automation-automation",
+  "path_key": "doppler-marketing-automation-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/doppler-marketing-automation-automation",
+    "branch": null
+  }
+}

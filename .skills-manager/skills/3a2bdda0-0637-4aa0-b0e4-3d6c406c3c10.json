@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3a2bdda0-0637-4aa0-b0e4-3d6c406c3c10",
+  "path": "crustdata-automation",
+  "path_key": "crustdata-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/crustdata-automation",
+    "branch": null
+  }
+}

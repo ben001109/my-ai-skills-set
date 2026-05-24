@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c3348da2-4c5e-43b9-a71e-7f8f56828af1",
+  "path": "convolo-ai-automation",
+  "path_key": "convolo-ai-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/convolo-ai-automation",
+    "branch": null
+  }
+}

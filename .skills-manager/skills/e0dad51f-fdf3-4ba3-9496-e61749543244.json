@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e0dad51f-fdf3-4ba3-9496-e61749543244",
+  "path": "front-automation",
+  "path_key": "front-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/front-automation",
+    "branch": null
+  }
+}

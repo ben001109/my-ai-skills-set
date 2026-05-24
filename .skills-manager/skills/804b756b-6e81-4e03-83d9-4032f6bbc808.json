@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "804b756b-6e81-4e03-83d9-4032f6bbc808",
+  "path": "algolia-automation",
+  "path_key": "algolia-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/algolia-automation",
+    "branch": null
+  }
+}

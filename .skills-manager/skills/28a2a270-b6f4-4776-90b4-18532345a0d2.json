@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "28a2a270-b6f4-4776-90b4-18532345a0d2",
+  "path": "agility-cms-automation",
+  "path_key": "agility-cms-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/agility-cms-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "daf39129-b364-49ec-ba65-0e14820f3f4b",
+  "path": "currents-api-automation",
+  "path_key": "currents-api-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/currents-api-automation",
+    "branch": null
+  }
+}

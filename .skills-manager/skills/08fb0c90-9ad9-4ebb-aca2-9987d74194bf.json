@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "08fb0c90-9ad9-4ebb-aca2-9987d74194bf",
+  "path": "curated-automation",
+  "path_key": "curated-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/curated-automation",
+    "branch": null
+  }
+}

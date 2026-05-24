@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "57f7ea8c-700f-4b13-a048-7ac24cad1661",
+  "path": "geokeo-automation",
+  "path_key": "geokeo-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/geokeo-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "06b1827d-e75f-4a80-8244-63231abcaa19",
+  "path": "flowiseai-automation",
+  "path_key": "flowiseai-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/flowiseai-automation",
+    "branch": null
+  }
+}

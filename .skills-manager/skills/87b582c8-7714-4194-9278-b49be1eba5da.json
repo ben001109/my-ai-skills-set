@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "87b582c8-7714-4194-9278-b49be1eba5da",
+  "path": "clearout-automation",
+  "path_key": "clearout-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/clearout-automation",
+    "branch": null
+  }
+}

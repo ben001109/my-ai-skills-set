@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8ea2ce3b-f8a3-4dda-b835-503c3d8ca4e6",
+  "path": "elorus-automation",
+  "path_key": "elorus-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/elorus-automation",
+    "branch": null
+  }
+}

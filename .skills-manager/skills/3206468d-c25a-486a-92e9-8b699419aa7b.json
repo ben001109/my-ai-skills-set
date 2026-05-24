@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3206468d-c25a-486a-92e9-8b699419aa7b",
+  "path": "asin-data-api-automation",
+  "path_key": "asin-data-api-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/asin-data-api-automation",
+    "branch": null
+  }
+}

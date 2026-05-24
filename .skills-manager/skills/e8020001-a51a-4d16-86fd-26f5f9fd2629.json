@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e8020001-a51a-4d16-86fd-26f5f9fd2629",
+  "path": "anchor-browser-automation",
+  "path_key": "anchor-browser-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/anchor-browser-automation",
+    "branch": null
+  }
+}

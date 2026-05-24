@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f88a886b-2a4e-413f-b46a-bd73a4d19563",
+  "path": "apiverve-automation",
+  "path_key": "apiverve-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/apiverve-automation",
+    "branch": null
+  }
+}

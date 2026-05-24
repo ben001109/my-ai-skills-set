@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "59d98674-1bd1-41a9-8046-bc59ab9f74de",
+  "path": "abuselpdb-automation",
+  "path_key": "abuselpdb-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/abuselpdb-automation",
+    "branch": null
+  }
+}

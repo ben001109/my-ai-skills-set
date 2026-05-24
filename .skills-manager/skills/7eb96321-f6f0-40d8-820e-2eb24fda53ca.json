@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7eb96321-f6f0-40d8-820e-2eb24fda53ca",
+  "path": "deel-automation",
+  "path_key": "deel-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/deel-automation",
+    "branch": null
+  }
+}

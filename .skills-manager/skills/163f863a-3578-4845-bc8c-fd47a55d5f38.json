@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "163f863a-3578-4845-bc8c-fd47a55d5f38",
+  "path": "fluxguard-automation",
+  "path_key": "fluxguard-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/fluxguard-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "21bebf15-6ea1-471c-8904-daf8e87c4843",
+  "path": "docsbot-ai-automation",
+  "path_key": "docsbot-ai-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/docsbot-ai-automation",
+    "branch": null
+  }
+}

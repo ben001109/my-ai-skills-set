@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0528128b-5cf7-43ea-8263-57ad471c4991",
+  "path": "beamer-automation",
+  "path_key": "beamer-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/beamer-automation",
+    "branch": null
+  }
+}

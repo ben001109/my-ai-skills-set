@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f84e9dbd-6631-408e-b62c-75721cf0db06",
+  "path": "docupilot-automation",
+  "path_key": "docupilot-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/docupilot-automation",
+    "branch": null
+  }
+}

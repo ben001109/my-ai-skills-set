@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "37add1cb-2014-4e76-b9a4-f3637e3c0be0",
+  "path": "browseai-automation",
+  "path_key": "browseai-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/browseai-automation",
+    "branch": null
+  }
+}

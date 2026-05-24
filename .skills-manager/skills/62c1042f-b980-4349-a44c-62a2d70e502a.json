@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "62c1042f-b980-4349-a44c-62a2d70e502a",
+  "path": "cdr-platform-automation",
+  "path_key": "cdr-platform-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/cdr-platform-automation",
+    "branch": null
+  }
+}

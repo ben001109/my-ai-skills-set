@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "05b9b8e8-ea91-4731-b247-f4226aef3315",
+  "path": "dropcontact-automation",
+  "path_key": "dropcontact-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/dropcontact-automation",
+    "branch": null
+  }
+}

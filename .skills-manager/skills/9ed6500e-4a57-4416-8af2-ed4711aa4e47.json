@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9ed6500e-4a57-4416-8af2-ed4711aa4e47",
+  "path": "apex27-automation",
+  "path_key": "apex27-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/apex27-automation",
+    "branch": null
+  }
+}

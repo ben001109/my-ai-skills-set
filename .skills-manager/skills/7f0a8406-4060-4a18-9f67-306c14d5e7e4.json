@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7f0a8406-4060-4a18-9f67-306c14d5e7e4",
+  "path": "gamma-automation",
+  "path_key": "gamma-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/gamma-automation",
+    "branch": null
+  }
+}

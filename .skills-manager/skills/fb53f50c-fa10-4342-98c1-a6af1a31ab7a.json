@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fb53f50c-fa10-4342-98c1-a6af1a31ab7a",
+  "path": "boxhero-automation",
+  "path_key": "boxhero-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/boxhero-automation",
+    "branch": null
+  }
+}

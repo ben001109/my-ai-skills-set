@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "772210a2-8d4c-43c5-9cdf-e5ada71121a2",
+  "path": "centralstationcrm-automation",
+  "path_key": "centralstationcrm-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/centralstationcrm-automation",
+    "branch": null
+  }
+}

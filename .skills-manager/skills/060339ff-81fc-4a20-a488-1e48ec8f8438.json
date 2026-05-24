@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "060339ff-81fc-4a20-a488-1e48ec8f8438",
+  "path": "dailybot-automation",
+  "path_key": "dailybot-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/dailybot-automation",
+    "branch": null
+  }
+}

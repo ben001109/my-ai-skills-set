@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cab2373d-52a6-4bbb-8c23-a18546ba086c",
+  "path": "adrapid-automation",
+  "path_key": "adrapid-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/adrapid-automation",
+    "branch": null
+  }
+}

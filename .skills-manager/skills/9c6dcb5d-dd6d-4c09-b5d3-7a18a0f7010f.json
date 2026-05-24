@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9c6dcb5d-dd6d-4c09-b5d3-7a18a0f7010f",
+  "path": "botpress-automation",
+  "path_key": "botpress-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/botpress-automation",
+    "branch": null
+  }
+}

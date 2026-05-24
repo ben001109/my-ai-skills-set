@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4314eebd-719b-4364-9b40-106a149c4c0c",
+  "path": "esignatures-io-automation",
+  "path_key": "esignatures-io-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/esignatures-io-automation",
+    "branch": null
+  }
+}

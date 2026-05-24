@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9ac72881-b7ae-4404-b384-6d248faa89fa",
+  "path": "agent-mail-automation",
+  "path_key": "agent-mail-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/agent-mail-automation",
+    "branch": null
+  }
+}

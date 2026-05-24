@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7d108b2c-7da3-4916-b5ee-cd280ff29e08",
+  "path": "buildkite-automation",
+  "path_key": "buildkite-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/buildkite-automation",
+    "branch": null
+  }
+}

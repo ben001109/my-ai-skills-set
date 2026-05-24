@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3cd0a6de-ed29-4735-a5c1-eeb1ec439235",
+  "path": "findymail-automation",
+  "path_key": "findymail-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/findymail-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8b9463ce-f97f-483c-b9c7-594e61f0f4ae",
+  "path": "baserow-automation",
+  "path_key": "baserow-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/baserow-automation",
+    "branch": null
+  }
+}

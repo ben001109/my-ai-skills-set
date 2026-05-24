@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9f821379-fa87-4e53-9392-d1ede1aa7ef9",
+  "path": "gift-up-automation",
+  "path_key": "gift-up-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/gift-up-automation",
+    "branch": null
+  }
+}

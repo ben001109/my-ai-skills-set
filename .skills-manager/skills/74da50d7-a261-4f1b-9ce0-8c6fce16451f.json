@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "74da50d7-a261-4f1b-9ce0-8c6fce16451f",
+  "path": "ambee-automation",
+  "path_key": "ambee-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/ambee-automation",
+    "branch": null
+  }
+}

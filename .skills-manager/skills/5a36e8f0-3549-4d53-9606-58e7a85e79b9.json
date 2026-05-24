@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5a36e8f0-3549-4d53-9606-58e7a85e79b9",
+  "path": "fraudlabs-pro-automation",
+  "path_key": "fraudlabs-pro-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/fraudlabs-pro-automation",
+    "branch": null
+  }
+}

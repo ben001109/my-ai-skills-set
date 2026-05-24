@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c9dd4f6d-72ac-459f-9bf2-45392d4ab009",
+  "path": "baselinker-automation",
+  "path_key": "baselinker-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/baselinker-automation",
+    "branch": null
+  }
+}

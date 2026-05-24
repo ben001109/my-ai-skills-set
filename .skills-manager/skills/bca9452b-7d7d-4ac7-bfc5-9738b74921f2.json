@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bca9452b-7d7d-4ac7-bfc5-9738b74921f2",
+  "path": "apiflash-automation",
+  "path_key": "apiflash-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/apiflash-automation",
+    "branch": null
+  }
+}

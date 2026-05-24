@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aa60abe5-a4ed-4299-a7e4-d557d764ea50",
+  "path": "better-stack-automation",
+  "path_key": "better-stack-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/better-stack-automation",
+    "branch": null
+  }
+}

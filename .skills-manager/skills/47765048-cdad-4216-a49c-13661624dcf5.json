@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "47765048-cdad-4216-a49c-13661624dcf5",
+  "path": "bigml-automation",
+  "path_key": "bigml-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/bigml-automation",
+    "branch": null
+  }
+}

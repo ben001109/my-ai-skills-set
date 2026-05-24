@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ebba560d-36b7-4920-92ef-3cc306820a94",
+  "path": "brex-staging-automation",
+  "path_key": "brex-staging-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/brex-staging-automation",
+    "branch": null
+  }
+}

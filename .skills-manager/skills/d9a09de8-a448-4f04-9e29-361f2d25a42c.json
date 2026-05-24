@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d9a09de8-a448-4f04-9e29-361f2d25a42c",
+  "path": "daffy-automation",
+  "path_key": "daffy-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/daffy-automation",
+    "branch": null
+  }
+}

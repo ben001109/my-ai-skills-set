@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c0f9c198-c118-43c0-964f-06074dad9e57",
+  "path": "chatwork-automation",
+  "path_key": "chatwork-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/chatwork-automation",
+    "branch": null
+  }
+}

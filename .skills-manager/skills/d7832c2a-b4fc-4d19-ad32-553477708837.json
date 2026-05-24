@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d7832c2a-b4fc-4d19-ad32-553477708837",
+  "path": "espocrm-automation",
+  "path_key": "espocrm-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/espocrm-automation",
+    "branch": null
+  }
+}

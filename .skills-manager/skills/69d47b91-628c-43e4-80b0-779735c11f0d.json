@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "69d47b91-628c-43e4-80b0-779735c11f0d",
+  "path": "brightpearl-automation",
+  "path_key": "brightpearl-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/brightpearl-automation",
+    "branch": null
+  }
+}

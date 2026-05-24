@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a349ca45-000a-48eb-9777-15479db0c249",
+  "path": "datagma-automation",
+  "path_key": "datagma-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/datagma-automation",
+    "branch": null
+  }
+}

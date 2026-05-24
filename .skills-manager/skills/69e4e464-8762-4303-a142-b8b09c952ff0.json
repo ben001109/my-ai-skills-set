@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "69e4e464-8762-4303-a142-b8b09c952ff0",
+  "path": "contentful-graphql-automation",
+  "path_key": "contentful-graphql-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/contentful-graphql-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "072a1b17-819a-40da-ba07-02d7596cb2e1",
+  "path": "blocknative-automation",
+  "path_key": "blocknative-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/blocknative-automation",
+    "branch": null
+  }
+}

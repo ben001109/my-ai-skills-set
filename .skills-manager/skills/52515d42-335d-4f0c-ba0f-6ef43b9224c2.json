@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "52515d42-335d-4f0c-ba0f-6ef43b9224c2",
+  "path": "docuseal-automation",
+  "path_key": "docuseal-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/docuseal-automation",
+    "branch": null
+  }
+}

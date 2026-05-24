@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "97b2971a-0de0-4fc8-bb1e-6b521fe407e9",
+  "path": "python-testing-patterns",
+  "path_key": "python-testing-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "wshobson/agents/python-testing-patterns",
+    "subpath": "plugins/python-development/skills/python-testing-patterns",
+    "branch": null
+  }
+}

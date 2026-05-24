@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "563b4939-93a6-4ce9-ac58-10eb3ae06732",
+  "path": "flutterwave-automation",
+  "path_key": "flutterwave-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/flutterwave-automation",
+    "branch": null
+  }
+}

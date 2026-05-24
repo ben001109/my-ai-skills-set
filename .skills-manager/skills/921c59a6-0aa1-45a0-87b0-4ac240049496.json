@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "921c59a6-0aa1-45a0-87b0-4ac240049496",
+  "path": "Excel Automation",
+  "path_key": "excel automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/excel-automation",
+    "branch": null
+  }
+}

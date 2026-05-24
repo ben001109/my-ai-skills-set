@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4d41ec00-c55e-45a5-bdf1-703f2013d4d9",
+  "path": "chmeetings-automation",
+  "path_key": "chmeetings-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/chmeetings-automation",
+    "branch": null
+  }
+}

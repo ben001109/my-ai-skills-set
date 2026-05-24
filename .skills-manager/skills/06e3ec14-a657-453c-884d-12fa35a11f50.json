@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "06e3ec14-a657-453c-884d-12fa35a11f50",
+  "path": "enigma-automation",
+  "path_key": "enigma-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/enigma-automation",
+    "branch": null
+  }
+}

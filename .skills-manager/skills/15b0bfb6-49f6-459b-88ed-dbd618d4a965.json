@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "15b0bfb6-49f6-459b-88ed-dbd618d4a965",
+  "path": "customjs-automation",
+  "path_key": "customjs-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/customjs-automation",
+    "branch": null
+  }
+}

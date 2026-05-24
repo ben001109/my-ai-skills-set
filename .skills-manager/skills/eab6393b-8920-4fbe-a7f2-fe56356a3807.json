@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eab6393b-8920-4fbe-a7f2-fe56356a3807",
+  "path": "formcarry-automation",
+  "path_key": "formcarry-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/formcarry-automation",
+    "branch": null
+  }
+}

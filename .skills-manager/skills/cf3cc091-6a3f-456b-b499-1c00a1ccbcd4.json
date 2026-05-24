@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cf3cc091-6a3f-456b-b499-1c00a1ccbcd4",
+  "path": "dotsimple-automation",
+  "path_key": "dotsimple-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/dotsimple-automation",
+    "branch": null
+  }
+}

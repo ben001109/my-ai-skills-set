@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "08af898e-bc9a-45fe-9de5-34d215713afe",
+  "path": "coassemble-automation",
+  "path_key": "coassemble-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/coassemble-automation",
+    "branch": null
+  }
+}

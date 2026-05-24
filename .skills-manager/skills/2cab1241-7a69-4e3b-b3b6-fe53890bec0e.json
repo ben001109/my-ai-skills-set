@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2cab1241-7a69-4e3b-b3b6-fe53890bec0e",
+  "path": "codereadr-automation",
+  "path_key": "codereadr-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/codereadr-automation",
+    "branch": null
+  }
+}

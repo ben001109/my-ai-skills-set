@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fdeb2f8d-266c-42c0-8990-24e1827ac12b",
+  "path": "felt-automation",
+  "path_key": "felt-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/felt-automation",
+    "branch": null
+  }
+}

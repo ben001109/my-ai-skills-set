@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bc7f561a-6f45-4cb5-aa72-70e1d9cba55b",
+  "path": "bugsnag-automation",
+  "path_key": "bugsnag-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/bugsnag-automation",
+    "branch": null
+  }
+}

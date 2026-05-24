@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6f42df41-ffea-4f77-b5f6-712122cd2145",
+  "path": "getform-automation",
+  "path_key": "getform-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/getform-automation",
+    "branch": null
+  }
+}

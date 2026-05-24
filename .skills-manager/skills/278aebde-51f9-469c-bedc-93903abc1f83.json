@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "278aebde-51f9-469c-bedc-93903abc1f83",
+  "path": "dialpad-automation",
+  "path_key": "dialpad-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/dialpad-automation",
+    "branch": null
+  }
+}

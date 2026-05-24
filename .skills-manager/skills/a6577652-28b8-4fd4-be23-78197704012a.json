@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a6577652-28b8-4fd4-be23-78197704012a",
+  "path": "Cloudinary Automation",
+  "path_key": "cloudinary automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/cloudinary-automation",
+    "branch": null
+  }
+}

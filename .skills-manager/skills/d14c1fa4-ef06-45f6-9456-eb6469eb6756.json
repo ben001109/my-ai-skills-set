@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d14c1fa4-ef06-45f6-9456-eb6469eb6756",
+  "path": "deepgram-automation",
+  "path_key": "deepgram-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/deepgram-automation",
+    "branch": null
+  }
+}

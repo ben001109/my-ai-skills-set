@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3749bde0-596b-46f2-87a7-3ce02638dccb",
+  "path": "esputnik-automation",
+  "path_key": "esputnik-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/esputnik-automation",
+    "branch": null
+  }
+}

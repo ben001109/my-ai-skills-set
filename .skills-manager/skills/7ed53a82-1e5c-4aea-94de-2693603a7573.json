@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7ed53a82-1e5c-4aea-94de-2693603a7573",
+  "path": "emailable-automation",
+  "path_key": "emailable-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/emailable-automation",
+    "branch": null
+  }
+}

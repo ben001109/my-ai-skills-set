@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b2f80428-62cc-4031-96a1-35346a19d239",
+  "path": "draftable-automation",
+  "path_key": "draftable-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/draftable-automation",
+    "branch": null
+  }
+}

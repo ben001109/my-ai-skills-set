@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ff2682bb-4408-4ed4-85d6-d0a3352d8af1",
+  "path": "amara-automation",
+  "path_key": "amara-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/amara-automation",
+    "branch": null
+  }
+}

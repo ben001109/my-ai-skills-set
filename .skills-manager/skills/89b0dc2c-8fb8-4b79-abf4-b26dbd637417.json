@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "89b0dc2c-8fb8-4b79-abf4-b26dbd637417",
+  "path": "astica-ai-automation",
+  "path_key": "astica-ai-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/astica-ai-automation",
+    "branch": null
+  }
+}

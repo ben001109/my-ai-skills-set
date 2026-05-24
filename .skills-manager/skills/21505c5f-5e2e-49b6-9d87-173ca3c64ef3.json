@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "21505c5f-5e2e-49b6-9d87-173ca3c64ef3",
+  "path": "cabinpanda-automation",
+  "path_key": "cabinpanda-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/cabinpanda-automation",
+    "branch": null
+  }
+}

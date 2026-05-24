@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e1ade23b-1f4d-44a1-b43f-8933eaaefa6d",
+  "path": "agencyzoom-automation",
+  "path_key": "agencyzoom-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/agencyzoom-automation",
+    "branch": null
+  }
+}

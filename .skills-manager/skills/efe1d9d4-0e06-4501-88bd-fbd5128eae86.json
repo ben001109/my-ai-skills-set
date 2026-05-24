@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "efe1d9d4-0e06-4501-88bd-fbd5128eae86",
+  "path": "botstar-automation",
+  "path_key": "botstar-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/botstar-automation",
+    "branch": null
+  }
+}

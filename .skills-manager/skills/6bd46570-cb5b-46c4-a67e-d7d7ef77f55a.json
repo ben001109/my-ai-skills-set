@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6bd46570-cb5b-46c4-a67e-d7d7ef77f55a",
+  "path": "craftmypdf-automation",
+  "path_key": "craftmypdf-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/craftmypdf-automation",
+    "branch": null
+  }
+}

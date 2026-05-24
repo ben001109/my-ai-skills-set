@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "81008297-7e26-42f0-9222-abd1e54c46bc",
+  "path": "bonsai-automation",
+  "path_key": "bonsai-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/bonsai-automation",
+    "branch": null
+  }
+}

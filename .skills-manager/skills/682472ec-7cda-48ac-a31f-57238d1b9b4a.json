@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "682472ec-7cda-48ac-a31f-57238d1b9b4a",
+  "path": "cloudflare-browser-rendering-automation",
+  "path_key": "cloudflare-browser-rendering-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/cloudflare-browser-rendering-automation",
+    "branch": null
+  }
+}

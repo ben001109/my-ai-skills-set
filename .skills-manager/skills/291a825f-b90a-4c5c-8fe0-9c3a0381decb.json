@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "291a825f-b90a-4c5c-8fe0-9c3a0381decb",
+  "path": "endorsal-automation",
+  "path_key": "endorsal-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/endorsal-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d2927dc0-9072-4fff-b4f8-60ce70907b5e",
+  "path": "foursquare-automation",
+  "path_key": "foursquare-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/foursquare-automation",
+    "branch": null
+  }
+}

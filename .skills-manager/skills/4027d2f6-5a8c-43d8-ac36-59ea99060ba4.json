@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4027d2f6-5a8c-43d8-ac36-59ea99060ba4",
+  "path": "dpd2-automation",
+  "path_key": "dpd2-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/dpd2-automation",
+    "branch": null
+  }
+}

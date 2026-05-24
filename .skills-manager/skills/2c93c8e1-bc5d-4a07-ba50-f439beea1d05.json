@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2c93c8e1-bc5d-4a07-ba50-f439beea1d05",
+  "path": "apilio-automation",
+  "path_key": "apilio-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/apilio-automation",
+    "branch": null
+  }
+}

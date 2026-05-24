@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8113ba87-a6a5-4254-ad51-102c43cfcf95",
+  "path": "dnsfilter-automation",
+  "path_key": "dnsfilter-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/dnsfilter-automation",
+    "branch": null
+  }
+}

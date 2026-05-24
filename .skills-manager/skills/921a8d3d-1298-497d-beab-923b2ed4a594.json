@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "921a8d3d-1298-497d-beab-923b2ed4a594",
+  "path": "composio-search-automation",
+  "path_key": "composio-search-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/composio-search-automation",
+    "branch": null
+  }
+}

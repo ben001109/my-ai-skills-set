@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a46091ea-2ac3-4455-8977-5eafd4074485",
+  "path": "exa-automation",
+  "path_key": "exa-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/exa-automation",
+    "branch": null
+  }
+}

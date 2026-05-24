@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "04274ea5-e14b-4ac3-bd1d-0721cc07679c",
+  "path": "docnify-automation",
+  "path_key": "docnify-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/docnify-automation",
+    "branch": null
+  }
+}

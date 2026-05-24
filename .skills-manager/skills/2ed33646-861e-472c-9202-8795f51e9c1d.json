@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2ed33646-861e-472c-9202-8795f51e9c1d",
+  "path": "brand-guidelines",
+  "path_key": "brand-guidelines",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "brand-guidelines",
+    "branch": null
+  }
+}

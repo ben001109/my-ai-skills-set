@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6419b61d-78e0-4224-92b5-2576e92c032a",
+  "path": "beaconstac-automation",
+  "path_key": "beaconstac-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/beaconstac-automation",
+    "branch": null
+  }
+}

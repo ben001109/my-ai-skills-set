@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9d2f1868-dd06-4584-b52f-4948708eb243",
+  "path": "callerapi-automation",
+  "path_key": "callerapi-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/callerapi-automation",
+    "branch": null
+  }
+}

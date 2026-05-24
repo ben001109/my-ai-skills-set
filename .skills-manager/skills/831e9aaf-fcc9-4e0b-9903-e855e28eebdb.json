@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "831e9aaf-fcc9-4e0b-9903-e855e28eebdb",
+  "path": "codacy-automation",
+  "path_key": "codacy-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/codacy-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "98cb0a5d-de3a-4c9f-a016-7ab1ddb142bb",
+  "path": "etermin-automation",
+  "path_key": "etermin-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/etermin-automation",
+    "branch": null
+  }
+}

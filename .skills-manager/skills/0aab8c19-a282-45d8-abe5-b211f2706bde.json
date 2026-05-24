@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0aab8c19-a282-45d8-abe5-b211f2706bde",
+  "path": "deadline-funnel-automation",
+  "path_key": "deadline-funnel-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/deadline-funnel-automation",
+    "branch": null
+  }
+}

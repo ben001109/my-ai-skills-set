@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0668c283-c697-44cf-a8ca-1268aa7f964b",
+  "path": "firmao-automation",
+  "path_key": "firmao-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/firmao-automation",
+    "branch": null
+  }
+}

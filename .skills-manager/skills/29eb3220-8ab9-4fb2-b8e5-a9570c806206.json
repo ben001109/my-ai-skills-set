@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "29eb3220-8ab9-4fb2-b8e5-a9570c806206",
+  "path": "doppler-secretops-automation",
+  "path_key": "doppler-secretops-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/doppler-secretops-automation",
+    "branch": null
+  }
+}

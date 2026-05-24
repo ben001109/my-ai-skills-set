@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "718194b1-07be-4366-b37a-dc129708322f",
+  "path": "appointo-automation",
+  "path_key": "appointo-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/appointo-automation",
+    "branch": null
+  }
+}

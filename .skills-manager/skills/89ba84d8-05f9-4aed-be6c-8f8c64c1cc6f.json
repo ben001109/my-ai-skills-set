@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "89ba84d8-05f9-4aed-be6c-8f8c64c1cc6f",
+  "path": "basin-automation",
+  "path_key": "basin-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/basin-automation",
+    "branch": null
+  }
+}

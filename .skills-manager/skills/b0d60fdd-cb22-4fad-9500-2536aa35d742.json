@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b0d60fdd-cb22-4fad-9500-2536aa35d742",
+  "path": "aeroleads-automation",
+  "path_key": "aeroleads-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/aeroleads-automation",
+    "branch": null
+  }
+}

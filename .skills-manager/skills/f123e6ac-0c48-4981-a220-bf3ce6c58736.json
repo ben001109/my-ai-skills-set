@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f123e6ac-0c48-4981-a220-bf3ce6c58736",
+  "path": "finmei-automation",
+  "path_key": "finmei-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/finmei-automation",
+    "branch": null
+  }
+}

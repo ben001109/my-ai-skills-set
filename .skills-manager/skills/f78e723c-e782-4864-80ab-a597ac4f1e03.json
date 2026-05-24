@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f78e723c-e782-4864-80ab-a597ac4f1e03",
+  "path": "addresszen-automation",
+  "path_key": "addresszen-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/addresszen-automation",
+    "branch": null
+  }
+}

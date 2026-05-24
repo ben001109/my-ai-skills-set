@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "820f3a31-db6d-4a38-8119-8aa6cf158515",
+  "path": "giphy-automation",
+  "path_key": "giphy-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/giphy-automation",
+    "branch": null
+  }
+}

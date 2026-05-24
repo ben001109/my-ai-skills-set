@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a36fce82-daca-43f6-9630-c09252a050c1",
+  "path": "genderize-automation",
+  "path_key": "genderize-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/genderize-automation",
+    "branch": null
+  }
+}

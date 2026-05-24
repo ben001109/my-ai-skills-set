@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6e1dee1d-cdb2-41de-8b4f-359fa1fd3b06",
+  "path": "Contentful Automation",
+  "path_key": "contentful automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/contentful-automation",
+    "branch": null
+  }
+}

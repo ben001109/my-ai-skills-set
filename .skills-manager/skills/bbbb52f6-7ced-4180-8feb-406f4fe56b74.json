@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bbbb52f6-7ced-4180-8feb-406f4fe56b74",
+  "path": "Ahrefs Automation",
+  "path_key": "ahrefs automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/ahrefs-automation",
+    "branch": null
+  }
+}

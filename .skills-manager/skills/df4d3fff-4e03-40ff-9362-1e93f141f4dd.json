@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "df4d3fff-4e03-40ff-9362-1e93f141f4dd",
+  "path": "genderapi-io-automation",
+  "path_key": "genderapi-io-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/genderapi-io-automation",
+    "branch": null
+  }
+}

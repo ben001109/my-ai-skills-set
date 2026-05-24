@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c23c2cf5-c87c-4bab-b26f-662e4fa0af45",
+  "path": "acculynx-automation",
+  "path_key": "acculynx-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/acculynx-automation",
+    "branch": null
+  }
+}

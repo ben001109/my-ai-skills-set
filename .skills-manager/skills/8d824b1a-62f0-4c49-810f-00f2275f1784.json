@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8d824b1a-62f0-4c49-810f-00f2275f1784",
+  "path": "digital-ocean-automation",
+  "path_key": "digital-ocean-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/digital-ocean-automation",
+    "branch": null
+  }
+}

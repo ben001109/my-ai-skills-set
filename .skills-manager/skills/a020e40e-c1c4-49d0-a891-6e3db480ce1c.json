@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a020e40e-c1c4-49d0-a891-6e3db480ce1c",
+  "path": "gagelist-automation",
+  "path_key": "gagelist-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/gagelist-automation",
+    "branch": null
+  }
+}

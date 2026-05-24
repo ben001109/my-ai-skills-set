@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "743a08da-9789-4eab-8571-0d6fe661d300",
+  "path": "fidel-api-automation",
+  "path_key": "fidel-api-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/fidel-api-automation",
+    "branch": null
+  }
+}

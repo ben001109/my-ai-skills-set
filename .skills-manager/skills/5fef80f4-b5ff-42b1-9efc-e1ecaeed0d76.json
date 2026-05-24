@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5fef80f4-b5ff-42b1-9efc-e1ecaeed0d76",
+  "path": "documenso-automation",
+  "path_key": "documenso-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/documenso-automation",
+    "branch": null
+  }
+}

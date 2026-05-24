@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "70ece288-3f0b-486b-8f0c-01abe8ebf2af",
+  "path": "appsflyer-automation",
+  "path_key": "appsflyer-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/appsflyer-automation",
+    "branch": null
+  }
+}

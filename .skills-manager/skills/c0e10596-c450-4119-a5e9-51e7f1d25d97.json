@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c0e10596-c450-4119-a5e9-51e7f1d25d97",
+  "path": "using-superpowers",
+  "path_key": "using-superpowers",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "obra/superpowers/using-superpowers",
+    "subpath": "skills/using-superpowers",
+    "branch": null
+  }
+}

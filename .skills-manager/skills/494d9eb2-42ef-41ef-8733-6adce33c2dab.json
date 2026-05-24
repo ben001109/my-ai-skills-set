@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "494d9eb2-42ef-41ef-8733-6adce33c2dab",
+  "path": "factorial-automation",
+  "path_key": "factorial-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/factorial-automation",
+    "branch": null
+  }
+}

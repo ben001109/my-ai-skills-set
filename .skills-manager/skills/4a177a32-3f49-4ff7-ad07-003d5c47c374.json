@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4a177a32-3f49-4ff7-ad07-003d5c47c374",
+  "path": "carbone-automation",
+  "path_key": "carbone-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/carbone-automation",
+    "branch": null
+  }
+}

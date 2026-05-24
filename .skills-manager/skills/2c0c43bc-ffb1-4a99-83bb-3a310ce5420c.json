@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2c0c43bc-ffb1-4a99-83bb-3a310ce5420c",
+  "path": "countdown-api-automation",
+  "path_key": "countdown-api-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/countdown-api-automation",
+    "branch": null
+  }
+}

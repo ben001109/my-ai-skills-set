@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8c408233-9a14-4f26-b723-c9c5476c6fc7",
+  "path": "drip-jobs-automation",
+  "path_key": "drip-jobs-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/drip-jobs-automation",
+    "branch": null
+  }
+}

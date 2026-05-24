@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7d03b1e8-0c64-4245-b5a7-39b974e048f8",
+  "path": "eventee-automation",
+  "path_key": "eventee-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/eventee-automation",
+    "branch": null
+  }
+}

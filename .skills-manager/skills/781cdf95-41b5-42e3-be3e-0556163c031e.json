@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "781cdf95-41b5-42e3-be3e-0556163c031e",
+  "path": "agiled-automation",
+  "path_key": "agiled-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/agiled-automation",
+    "branch": null
+  }
+}

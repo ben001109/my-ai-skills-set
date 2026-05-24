@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "44f1efd4-d855-4f01-85cc-75c468fc42c9",
+  "path": "finerworks-automation",
+  "path_key": "finerworks-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/finerworks-automation",
+    "branch": null
+  }
+}

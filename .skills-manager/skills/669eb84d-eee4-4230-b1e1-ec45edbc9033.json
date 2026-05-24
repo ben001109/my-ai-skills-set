@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "669eb84d-eee4-4230-b1e1-ec45edbc9033",
+  "path": "ElevenLabs Automation",
+  "path_key": "elevenlabs automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/elevenlabs-automation",
+    "branch": null
+  }
+}

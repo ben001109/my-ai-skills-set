@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e5f2b5ba-13bb-4d54-8cb0-280e47d9ce67",
+  "path": "everhour-automation",
+  "path_key": "everhour-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/everhour-automation",
+    "branch": null
+  }
+}

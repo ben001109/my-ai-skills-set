@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ad85da7c-22b8-46ee-875f-efca9fa19a3a",
+  "path": "campayn-automation",
+  "path_key": "campayn-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/campayn-automation",
+    "branch": null
+  }
+}

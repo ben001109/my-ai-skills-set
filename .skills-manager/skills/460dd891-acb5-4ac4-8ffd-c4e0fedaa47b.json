@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "460dd891-acb5-4ac4-8ffd-c4e0fedaa47b",
+  "path": "campaign-cleaner-automation",
+  "path_key": "campaign-cleaner-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/campaign-cleaner-automation",
+    "branch": null
+  }
+}

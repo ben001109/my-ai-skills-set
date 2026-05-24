@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "70e8f86f-327a-4875-acb5-4da87a7f6525",
+  "path": "dripcel-automation",
+  "path_key": "dripcel-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/dripcel-automation",
+    "branch": null
+  }
+}

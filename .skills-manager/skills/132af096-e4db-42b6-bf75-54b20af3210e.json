@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "132af096-e4db-42b6-bf75-54b20af3210e",
+  "path": "apaleo-automation",
+  "path_key": "apaleo-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/apaleo-automation",
+    "branch": null
+  }
+}

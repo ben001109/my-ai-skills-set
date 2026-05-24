@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d17fdf1c-3072-4c3a-87a8-69e2bf59b346",
+  "path": "fibery-automation",
+  "path_key": "fibery-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/fibery-automation",
+    "branch": null
+  }
+}

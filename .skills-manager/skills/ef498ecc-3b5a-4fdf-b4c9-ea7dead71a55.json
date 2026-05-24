@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ef498ecc-3b5a-4fdf-b4c9-ea7dead71a55",
+  "path": "cloudconvert-automation",
+  "path_key": "cloudconvert-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/cloudconvert-automation",
+    "branch": null
+  }
+}

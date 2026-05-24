@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "631c737a-078e-4ef7-a9d3-5d8e6fa04067",
+  "path": "fomo-automation",
+  "path_key": "fomo-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/fomo-automation",
+    "branch": null
+  }
+}

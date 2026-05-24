@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eddedca9-4f1b-4ed4-b70e-8a3da30c1a48",
+  "path": "cloudpress-automation",
+  "path_key": "cloudpress-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/cloudpress-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "57e2fc9a-3f25-4f67-9a13-6026ad528068",
+  "path": "callpage-automation",
+  "path_key": "callpage-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/callpage-automation",
+    "branch": null
+  }
+}

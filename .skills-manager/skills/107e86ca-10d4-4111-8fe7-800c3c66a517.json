@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "107e86ca-10d4-4111-8fe7-800c3c66a517",
+  "path": "documint-automation",
+  "path_key": "documint-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/documint-automation",
+    "branch": null
+  }
+}

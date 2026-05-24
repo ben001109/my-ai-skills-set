@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "921e6665-5dda-47f1-b74f-ea785e2e4c94",
+  "path": "browserless-automation",
+  "path_key": "browserless-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/browserless-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "040f766e-7821-4efe-ab16-c95c56d0a4ef",
+  "path": "btcpay-server-automation",
+  "path_key": "btcpay-server-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/btcpay-server-automation",
+    "branch": null
+  }
+}

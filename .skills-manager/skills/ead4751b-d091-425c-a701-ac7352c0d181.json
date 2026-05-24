@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ead4751b-d091-425c-a701-ac7352c0d181",
+  "path": "digicert-automation",
+  "path_key": "digicert-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/digicert-automation",
+    "branch": null
+  }
+}

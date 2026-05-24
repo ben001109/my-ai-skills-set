@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fb32be46-14dd-461f-bffe-bed503cb5916",
+  "path": "cloudlayer-automation",
+  "path_key": "cloudlayer-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/cloudlayer-automation",
+    "branch": null
+  }
+}

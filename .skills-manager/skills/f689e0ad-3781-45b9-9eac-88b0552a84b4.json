@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f689e0ad-3781-45b9-9eac-88b0552a84b4",
+  "path": "api-sports-automation",
+  "path_key": "api-sports-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/api-sports-automation",
+    "branch": null
+  }
+}

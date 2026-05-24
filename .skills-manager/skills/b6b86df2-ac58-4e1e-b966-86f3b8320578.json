@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b6b86df2-ac58-4e1e-b966-86f3b8320578",
+  "path": "cutt-ly-automation",
+  "path_key": "cutt-ly-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/cutt-ly-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "65390eae-d53b-4389-825d-8e059ffed711",
+  "path": "bestbuy-automation",
+  "path_key": "bestbuy-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/bestbuy-automation",
+    "branch": null
+  }
+}

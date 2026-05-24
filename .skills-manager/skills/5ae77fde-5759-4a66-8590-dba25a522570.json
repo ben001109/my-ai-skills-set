@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5ae77fde-5759-4a66-8590-dba25a522570",
+  "path": "axonaut-automation",
+  "path_key": "axonaut-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/axonaut-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ed472d40-903b-4966-9646-aca52947ea18",
+  "path": "aero-workflow-automation",
+  "path_key": "aero-workflow-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/aero-workflow-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9a034114-89b0-49c8-923a-4d3dae15ed0e",
+  "path": "Customer.io Automation",
+  "path_key": "customer.io automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/customerio-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "abaac8ef-1615-40fe-904a-34ede8edae24",
+  "path": "cats-automation",
+  "path_key": "cats-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/cats-automation",
+    "branch": null
+  }
+}

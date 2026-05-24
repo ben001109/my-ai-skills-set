@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "18654be0-3fe4-42b6-a06c-7e069cd1d450",
+  "path": "aryn-automation",
+  "path_key": "aryn-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/aryn-automation",
+    "branch": null
+  }
+}

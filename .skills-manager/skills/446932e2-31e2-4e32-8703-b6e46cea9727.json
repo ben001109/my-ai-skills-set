@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "446932e2-31e2-4e32-8703-b6e46cea9727",
+  "path": "docupost-automation",
+  "path_key": "docupost-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/docupost-automation",
+    "branch": null
+  }
+}

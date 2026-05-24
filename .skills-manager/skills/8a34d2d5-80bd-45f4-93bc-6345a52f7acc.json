@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8a34d2d5-80bd-45f4-93bc-6345a52f7acc",
+  "path": "breeze-automation",
+  "path_key": "breeze-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/breeze-automation",
+    "branch": null
+  }
+}

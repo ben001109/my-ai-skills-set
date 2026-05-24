@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bca87d05-9c1f-45c8-8dff-d586b676cadd",
+  "path": "feathery-automation",
+  "path_key": "feathery-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/feathery-automation",
+    "branch": null
+  }
+}

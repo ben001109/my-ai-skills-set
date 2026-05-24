@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a6340424-35c9-47fa-9bf6-2d2c95958db3",
+  "path": "fireberry-automation",
+  "path_key": "fireberry-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/fireberry-automation",
+    "branch": null
+  }
+}

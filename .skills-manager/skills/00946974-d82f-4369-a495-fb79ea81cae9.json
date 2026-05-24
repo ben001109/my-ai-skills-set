@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "00946974-d82f-4369-a495-fb79ea81cae9",
+  "path": "convertapi-automation",
+  "path_key": "convertapi-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/convertapi-automation",
+    "branch": null
+  }
+}

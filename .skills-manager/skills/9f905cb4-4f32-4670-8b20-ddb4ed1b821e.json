@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9f905cb4-4f32-4670-8b20-ddb4ed1b821e",
+  "path": "expofp-automation",
+  "path_key": "expofp-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/expofp-automation",
+    "branch": null
+  }
+}

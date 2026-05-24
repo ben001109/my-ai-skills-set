@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "66cd1c34-90d6-4b67-89cc-bce658310104",
+  "path": "api-labz-automation",
+  "path_key": "api-labz-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/api-labz-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9475fa83-1fa8-4cdb-a16b-88549b452a97",
+  "path": "bolt-iot-automation",
+  "path_key": "bolt-iot-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/bolt-iot-automation",
+    "branch": null
+  }
+}

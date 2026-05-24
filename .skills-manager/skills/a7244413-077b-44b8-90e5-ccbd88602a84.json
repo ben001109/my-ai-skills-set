@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a7244413-077b-44b8-90e5-ccbd88602a84",
+  "path": "alchemy-automation",
+  "path_key": "alchemy-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/alchemy-automation",
+    "branch": null
+  }
+}

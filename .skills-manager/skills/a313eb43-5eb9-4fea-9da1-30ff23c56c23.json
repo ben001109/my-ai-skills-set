@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a313eb43-5eb9-4fea-9da1-30ff23c56c23",
+  "path": "corrently-automation",
+  "path_key": "corrently-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/corrently-automation",
+    "branch": null
+  }
+}

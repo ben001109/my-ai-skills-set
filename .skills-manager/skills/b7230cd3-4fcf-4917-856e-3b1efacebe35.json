@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b7230cd3-4fcf-4917-856e-3b1efacebe35",
+  "path": "brightdata-automation",
+  "path_key": "brightdata-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/brightdata-automation",
+    "branch": null
+  }
+}

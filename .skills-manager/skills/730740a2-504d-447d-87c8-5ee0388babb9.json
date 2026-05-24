@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "730740a2-504d-447d-87c8-5ee0388babb9",
+  "path": "algodocs-automation",
+  "path_key": "algodocs-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/algodocs-automation",
+    "branch": null
+  }
+}

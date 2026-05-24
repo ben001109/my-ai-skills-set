@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "15190d8a-4857-4058-8b7c-630f8fd21a79",
+  "path": "bench-automation",
+  "path_key": "bench-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/bench-automation",
+    "branch": null
+  }
+}

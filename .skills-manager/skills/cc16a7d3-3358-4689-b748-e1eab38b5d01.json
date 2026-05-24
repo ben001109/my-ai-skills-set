@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cc16a7d3-3358-4689-b748-e1eab38b5d01",
+  "path": "accredible-certificates-automation",
+  "path_key": "accredible-certificates-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/accredible-certificates-automation",
+    "branch": null
+  }
+}

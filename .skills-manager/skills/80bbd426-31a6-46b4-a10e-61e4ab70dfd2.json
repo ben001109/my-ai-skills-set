@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "80bbd426-31a6-46b4-a10e-61e4ab70dfd2",
+  "path": "Attio Automation",
+  "path_key": "attio automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/attio-automation",
+    "branch": null
+  }
+}

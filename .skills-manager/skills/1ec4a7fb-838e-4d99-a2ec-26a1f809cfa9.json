@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1ec4a7fb-838e-4d99-a2ec-26a1f809cfa9",
+  "path": "crowdin-automation",
+  "path_key": "crowdin-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/crowdin-automation",
+    "branch": null
+  }
+}

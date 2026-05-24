@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "55f1237a-2fbc-4429-a520-fb62316c6890",
+  "path": "chatfai-automation",
+  "path_key": "chatfai-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/chatfai-automation",
+    "branch": null
+  }
+}

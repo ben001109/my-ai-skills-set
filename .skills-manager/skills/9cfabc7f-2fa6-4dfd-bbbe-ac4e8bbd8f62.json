@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9cfabc7f-2fa6-4dfd-bbbe-ac4e8bbd8f62",
+  "path": "diffbot-automation",
+  "path_key": "diffbot-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/diffbot-automation",
+    "branch": null
+  }
+}

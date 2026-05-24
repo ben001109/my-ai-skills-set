@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7586dbd1-210b-4b1f-b566-0ec1e662a778",
+  "path": "fixer-io-automation",
+  "path_key": "fixer-io-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/fixer-io-automation",
+    "branch": null
+  }
+}

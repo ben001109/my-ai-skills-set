@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5215409f-4afd-4028-b025-95d2d1cc248d",
+  "path": "gigasheet-automation",
+  "path_key": "gigasheet-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/gigasheet-automation",
+    "branch": null
+  }
+}

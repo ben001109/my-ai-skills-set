@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "35fdd2d1-8bf6-4078-b1eb-c7edfaa4fb21",
+  "path": "changelog-generator",
+  "path_key": "changelog-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "changelog-generator",
+    "branch": null
+  }
+}

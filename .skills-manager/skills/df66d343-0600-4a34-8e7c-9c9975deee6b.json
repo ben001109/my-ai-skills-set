@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "df66d343-0600-4a34-8e7c-9c9975deee6b",
+  "path": "bitquery-automation",
+  "path_key": "bitquery-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/bitquery-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c2408dc0-d3e7-49ea-bd4b-cad039c6739a",
+  "path": "Clockify Automation",
+  "path_key": "clockify automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/clockify-automation",
+    "branch": null
+  }
+}

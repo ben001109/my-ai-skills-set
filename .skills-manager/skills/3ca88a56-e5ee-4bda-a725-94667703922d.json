@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3ca88a56-e5ee-4bda-a725-94667703922d",
+  "path": "connecteam-automation",
+  "path_key": "connecteam-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/connecteam-automation",
+    "branch": null
+  }
+}

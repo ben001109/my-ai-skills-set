@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "176b57ff-6c41-410c-bec3-e64546f3d0bc",
+  "path": "async-interview-automation",
+  "path_key": "async-interview-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/async-interview-automation",
+    "branch": null
+  }
+}

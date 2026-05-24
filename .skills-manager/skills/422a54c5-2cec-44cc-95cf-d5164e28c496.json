@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "422a54c5-2cec-44cc-95cf-d5164e28c496",
+  "path": "blackboard-automation",
+  "path_key": "blackboard-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/blackboard-automation",
+    "branch": null
+  }
+}

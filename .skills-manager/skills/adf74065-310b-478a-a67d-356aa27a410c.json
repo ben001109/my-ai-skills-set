@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "adf74065-310b-478a-a67d-356aa27a410c",
+  "path": "classmarker-automation",
+  "path_key": "classmarker-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/classmarker-automation",
+    "branch": null
+  }
+}

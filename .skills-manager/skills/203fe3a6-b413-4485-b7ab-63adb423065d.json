@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "203fe3a6-b413-4485-b7ab-63adb423065d",
+  "path": "artifacts-builder",
+  "path_key": "artifacts-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "artifacts-builder",
+    "branch": null
+  }
+}

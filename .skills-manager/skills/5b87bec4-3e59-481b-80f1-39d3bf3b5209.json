@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5b87bec4-3e59-481b-80f1-39d3bf3b5209",
+  "path": "breezy-hr-automation",
+  "path_key": "breezy-hr-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/breezy-hr-automation",
+    "branch": null
+  }
+}

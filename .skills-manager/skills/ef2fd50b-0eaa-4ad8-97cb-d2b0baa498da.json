@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ef2fd50b-0eaa-4ad8-97cb-d2b0baa498da",
+  "path": "bolna-automation",
+  "path_key": "bolna-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/bolna-automation",
+    "branch": null
+  }
+}

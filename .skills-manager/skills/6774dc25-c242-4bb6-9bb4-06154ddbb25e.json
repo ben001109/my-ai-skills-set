@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6774dc25-c242-4bb6-9bb4-06154ddbb25e",
+  "path": "encodian-automation",
+  "path_key": "encodian-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/encodian-automation",
+    "branch": null
+  }
+}

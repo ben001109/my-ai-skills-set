@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "93efc3b3-b231-490b-a604-3b2d8ba219a4",
+  "path": "detrack-automation",
+  "path_key": "detrack-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/detrack-automation",
+    "branch": null
+  }
+}

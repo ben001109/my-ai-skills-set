@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3deec52b-84e5-468c-913d-c55bb58bfe7b",
+  "path": "FreshBooks Automation",
+  "path_key": "freshbooks automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/freshbooks-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a77904a5-51d8-426d-b4a3-bdf5ed11d7d5",
+  "path": "callingly-automation",
+  "path_key": "callingly-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/callingly-automation",
+    "branch": null
+  }
+}

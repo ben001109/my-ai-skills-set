@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9de80dcf-871f-44bb-8c54-c29f9741c35e",
+  "path": "amazon-automation",
+  "path_key": "amazon-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/amazon-automation",
+    "branch": null
+  }
+}

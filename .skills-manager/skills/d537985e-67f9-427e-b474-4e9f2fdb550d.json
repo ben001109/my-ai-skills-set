@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d537985e-67f9-427e-b474-4e9f2fdb550d",
+  "path": "apitemplate-io-automation",
+  "path_key": "apitemplate-io-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/apitemplate-io-automation",
+    "branch": null
+  }
+}

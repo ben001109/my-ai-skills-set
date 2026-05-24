@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c9106e83-64e0-47a7-94db-bc0b166c5375",
+  "path": "docker_hub-automation",
+  "path_key": "docker_hub-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/docker_hub-automation",
+    "branch": null
+  }
+}

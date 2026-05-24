@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e6417564-f710-433e-b994-d04e47e408a2",
+  "path": "active-campaign-automation",
+  "path_key": "active-campaign-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/active-campaign-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a03b3367-b709-4953-bd68-4043db0f815b",
+  "path": "clickmeeting-automation",
+  "path_key": "clickmeeting-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/clickmeeting-automation",
+    "branch": null
+  }
+}

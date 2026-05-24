@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "266707e6-9060-401b-b938-a214f390d55e",
+  "path": "beaconchain-automation",
+  "path_key": "beaconchain-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/beaconchain-automation",
+    "branch": null
+  }
+}

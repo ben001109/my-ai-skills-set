@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a145d02c-6287-4146-a80d-e28a709da7e3",
+  "path": "Firecrawl Automation",
+  "path_key": "firecrawl automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/firecrawl-automation",
+    "branch": null
+  }
+}

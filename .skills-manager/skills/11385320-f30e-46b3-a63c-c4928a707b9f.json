@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "11385320-f30e-46b3-a63c-c4928a707b9f",
+  "path": "census-bureau-automation",
+  "path_key": "census-bureau-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/census-bureau-automation",
+    "branch": null
+  }
+}

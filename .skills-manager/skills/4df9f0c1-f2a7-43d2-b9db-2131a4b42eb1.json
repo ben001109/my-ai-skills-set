@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4df9f0c1-f2a7-43d2-b9db-2131a4b42eb1",
+  "path": "Coinbase Automation",
+  "path_key": "coinbase automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/coinbase-automation",
+    "branch": null
+  }
+}

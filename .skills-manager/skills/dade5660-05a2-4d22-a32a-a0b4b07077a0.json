@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dade5660-05a2-4d22-a32a-a0b4b07077a0",
+  "path": "coinmarketcal-automation",
+  "path_key": "coinmarketcal-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/coinmarketcal-automation",
+    "branch": null
+  }
+}

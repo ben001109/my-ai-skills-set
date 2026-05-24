@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "48b740f8-f653-4222-a920-713ecaade755",
+  "path": "agenty-automation",
+  "path_key": "agenty-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/agenty-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5ed19f0f-9148-4922-ab3d-f7875a9d4259",
+  "path": "Facebook Automation",
+  "path_key": "facebook automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/facebook-automation",
+    "branch": null
+  }
+}

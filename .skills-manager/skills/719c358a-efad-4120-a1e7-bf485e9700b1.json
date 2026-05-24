@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "719c358a-efad-4120-a1e7-bf485e9700b1",
+  "path": "better-proposals-automation",
+  "path_key": "better-proposals-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/better-proposals-automation",
+    "branch": null
+  }
+}

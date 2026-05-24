@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "18f12df0-f5b3-4bda-bd73-1a26e7f4a44b",
+  "path": "formbricks-automation",
+  "path_key": "formbricks-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/formbricks-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4cdf582c-5d68-46da-a2d8-a0088712f831",
+  "path": "browser-tool-automation",
+  "path_key": "browser-tool-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/browser-tool-automation",
+    "branch": null
+  }
+}

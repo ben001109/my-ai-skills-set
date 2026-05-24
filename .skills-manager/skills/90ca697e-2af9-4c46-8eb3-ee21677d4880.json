@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "90ca697e-2af9-4c46-8eb3-ee21677d4880",
+  "path": "gemini-automation",
+  "path_key": "gemini-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/gemini-automation",
+    "branch": null
+  }
+}

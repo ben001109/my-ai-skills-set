@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "973583aa-e56d-4c36-bbcd-ec0727e12dd3",
+  "path": "adyntel-automation",
+  "path_key": "adyntel-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/adyntel-automation",
+    "branch": null
+  }
+}

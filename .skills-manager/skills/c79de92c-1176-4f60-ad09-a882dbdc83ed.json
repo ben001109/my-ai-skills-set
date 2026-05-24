@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c79de92c-1176-4f60-ad09-a882dbdc83ed",
+  "path": "geoapify-automation",
+  "path_key": "geoapify-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/geoapify-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f9e556a7-9536-4636-9d43-54e58ba2cf79",
+  "path": "abyssale-automation",
+  "path_key": "abyssale-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/abyssale-automation",
+    "branch": null
+  }
+}

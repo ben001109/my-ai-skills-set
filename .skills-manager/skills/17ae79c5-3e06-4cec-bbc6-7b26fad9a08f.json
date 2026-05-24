@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "17ae79c5-3e06-4cec-bbc6-7b26fad9a08f",
+  "path": "cults-automation",
+  "path_key": "cults-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/cults-automation",
+    "branch": null
+  }
+}

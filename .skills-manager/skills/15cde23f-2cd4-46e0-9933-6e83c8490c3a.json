@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "15cde23f-2cd4-46e0-9933-6e83c8490c3a",
+  "path": "castingwords-automation",
+  "path_key": "castingwords-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/castingwords-automation",
+    "branch": null
+  }
+}

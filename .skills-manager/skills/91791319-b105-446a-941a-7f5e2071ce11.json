@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "91791319-b105-446a-941a-7f5e2071ce11",
+  "path": "-21risk-automation",
+  "path_key": "-21risk-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/-21risk-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4728e7d4-0a11-4d63-9f92-829873b2f569",
+  "path": "emelia-automation",
+  "path_key": "emelia-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/emelia-automation",
+    "branch": null
+  }
+}

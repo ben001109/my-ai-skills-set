@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8f79a876-49d4-4b4c-8a78-d94fa292c612",
+  "path": "appveyor-automation",
+  "path_key": "appveyor-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/appveyor-automation",
+    "branch": null
+  }
+}

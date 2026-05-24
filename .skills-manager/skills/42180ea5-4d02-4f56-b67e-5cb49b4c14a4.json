@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "42180ea5-4d02-4f56-b67e-5cb49b4c14a4",
+  "path": "appdrag-automation",
+  "path_key": "appdrag-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/appdrag-automation",
+    "branch": null
+  }
+}

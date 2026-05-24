@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ed54ff3c-d88b-4432-906a-fd8c01c54ff3",
+  "path": "formdesk-automation",
+  "path_key": "formdesk-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/formdesk-automation",
+    "branch": null
+  }
+}

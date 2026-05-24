@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a1a287c9-45c4-4827-919a-72cf06b9e994",
+  "path": "bigmailer-automation",
+  "path_key": "bigmailer-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/bigmailer-automation",
+    "branch": null
+  }
+}

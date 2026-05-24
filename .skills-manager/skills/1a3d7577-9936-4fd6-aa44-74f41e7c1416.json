@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1a3d7577-9936-4fd6-aa44-74f41e7c1416",
+  "path": "faceup-automation",
+  "path_key": "faceup-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/faceup-automation",
+    "branch": null
+  }
+}

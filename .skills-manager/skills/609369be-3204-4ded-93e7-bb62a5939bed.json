@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "609369be-3204-4ded-93e7-bb62a5939bed",
+  "path": "chatbotkit-automation",
+  "path_key": "chatbotkit-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/chatbotkit-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fb6bbfe4-1c2c-400c-acdf-62e63a441ffa",
+  "path": "flexisign-automation",
+  "path_key": "flexisign-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/flexisign-automation",
+    "branch": null
+  }
+}

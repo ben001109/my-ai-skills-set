@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5117ab13-7217-49d6-afb5-0a76cca359b2",
+  "path": "Ashby Automation",
+  "path_key": "ashby automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/ashby-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5ec85954-5ba4-4a31-8ac6-54c020e5fa1d",
+  "path": "bubble-automation",
+  "path_key": "bubble-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/bubble-automation",
+    "branch": null
+  }
+}

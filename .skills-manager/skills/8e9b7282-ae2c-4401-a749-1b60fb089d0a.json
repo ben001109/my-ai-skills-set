@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8e9b7282-ae2c-4401-a749-1b60fb089d0a",
+  "path": "big-data-cloud-automation",
+  "path_key": "big-data-cloud-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/big-data-cloud-automation",
+    "branch": null
+  }
+}

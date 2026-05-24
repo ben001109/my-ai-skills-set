@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "11224f27-934f-4acf-9220-25ffaf87e2b8",
+  "path": "fireflies-automation",
+  "path_key": "fireflies-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/fireflies-automation",
+    "branch": null
+  }
+}

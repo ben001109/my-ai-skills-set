@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "53019b2b-96b3-4dfc-8588-51eb0a6ca761",
+  "path": "epic-games-automation",
+  "path_key": "epic-games-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/epic-games-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "47e97250-d13d-47fa-a54c-61e4923cedd5",
+  "path": "cincopa-automation",
+  "path_key": "cincopa-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/cincopa-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5db4514d-aee0-436d-9cf0-e82ce595aae2",
+  "path": "bigpicture-io-automation",
+  "path_key": "bigpicture-io-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/bigpicture-io-automation",
+    "branch": null
+  }
+}

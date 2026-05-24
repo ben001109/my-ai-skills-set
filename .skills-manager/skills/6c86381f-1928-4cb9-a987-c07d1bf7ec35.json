@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6c86381f-1928-4cb9-a987-c07d1bf7ec35",
+  "path": "visual-explainer",
+  "path_key": "visual-explainer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

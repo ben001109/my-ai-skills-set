@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c71eb374-5f15-4f80-9b50-c4379b94d522",
+  "path": "eventzilla-automation",
+  "path_key": "eventzilla-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/eventzilla-automation",
+    "branch": null
+  }
+}

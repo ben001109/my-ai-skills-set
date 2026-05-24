@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "318ee964-6430-40c0-8da1-92fc69a3674b",
+  "path": "affinda-automation",
+  "path_key": "affinda-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/affinda-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bd2493ac-0f43-4584-ac24-13452fa83121",
+  "path": "amcards-automation",
+  "path_key": "amcards-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/amcards-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d248e9af-e407-4d09-b295-9efe0d1bd9df",
+  "path": "eodhd-apis-automation",
+  "path_key": "eodhd-apis-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/eodhd-apis-automation",
+    "branch": null
+  }
+}

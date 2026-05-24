@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a963eb8f-9be6-492f-a944-a41249633fe3",
+  "path": "dropbox-sign-automation",
+  "path_key": "dropbox-sign-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/dropbox-sign-automation",
+    "branch": null
+  }
+}

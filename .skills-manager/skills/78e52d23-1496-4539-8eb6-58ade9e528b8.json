@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "78e52d23-1496-4539-8eb6-58ade9e528b8",
+  "path": "cloudcart-automation",
+  "path_key": "cloudcart-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/cloudcart-automation",
+    "branch": null
+  }
+}

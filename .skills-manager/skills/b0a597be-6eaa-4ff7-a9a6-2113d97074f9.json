@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b0a597be-6eaa-4ff7-a9a6-2113d97074f9",
+  "path": "echtpost-automation",
+  "path_key": "echtpost-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/echtpost-automation",
+    "branch": null
+  }
+}

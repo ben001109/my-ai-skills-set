@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "66aa9b80-e4e8-4a4c-821c-fb2c481d9ad9",
+  "path": "dreamstudio-automation",
+  "path_key": "dreamstudio-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/dreamstudio-automation",
+    "branch": null
+  }
+}

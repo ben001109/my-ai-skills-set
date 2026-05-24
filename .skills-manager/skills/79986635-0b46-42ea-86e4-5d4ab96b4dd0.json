@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "79986635-0b46-42ea-86e4-5d4ab96b4dd0",
+  "path": "discordbot-automation",
+  "path_key": "discordbot-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/discordbot-automation",
+    "branch": null
+  }
+}

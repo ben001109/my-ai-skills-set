@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "66eb38c3-e437-4332-b91b-20f19188b387",
+  "path": "agentql-automation",
+  "path_key": "agentql-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/agentql-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "55508ee6-f55e-42aa-a45d-0a1ab2495045",
+  "path": "borneo-automation",
+  "path_key": "borneo-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/borneo-automation",
+    "branch": null
+  }
+}

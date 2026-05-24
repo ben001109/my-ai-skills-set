@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0066bcca-478d-4925-a104-4fa3074c9164",
+  "path": "auth0-automation",
+  "path_key": "auth0-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/auth0-automation",
+    "branch": null
+  }
+}

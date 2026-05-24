@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9f8470c3-8e59-42a1-95da-32deeeef0798",
+  "path": "bunnycdn-automation",
+  "path_key": "bunnycdn-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/bunnycdn-automation",
+    "branch": null
+  }
+}

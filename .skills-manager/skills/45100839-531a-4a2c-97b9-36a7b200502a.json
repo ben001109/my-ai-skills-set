@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "45100839-531a-4a2c-97b9-36a7b200502a",
+  "path": "ascora-automation",
+  "path_key": "ascora-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/ascora-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f3fb9256-56d6-4dae-9091-a919e2f17e8b",
+  "path": "Apify Automation",
+  "path_key": "apify automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/apify-automation",
+    "branch": null
+  }
+}

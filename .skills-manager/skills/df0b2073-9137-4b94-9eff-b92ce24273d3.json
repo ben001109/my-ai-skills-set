@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "df0b2073-9137-4b94-9eff-b92ce24273d3",
+  "path": "bugbug-automation",
+  "path_key": "bugbug-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/bugbug-automation",
+    "branch": null
+  }
+}

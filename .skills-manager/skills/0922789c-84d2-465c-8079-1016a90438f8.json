@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0922789c-84d2-465c-8079-1016a90438f8",
+  "path": "ambient-weather-automation",
+  "path_key": "ambient-weather-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/ambient-weather-automation",
+    "branch": null
+  }
+}

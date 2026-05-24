@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "914b64bb-e540-4fd6-9627-904092bb71ab",
+  "path": "benchmark-email-automation",
+  "path_key": "benchmark-email-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/benchmark-email-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "68c8ef2e-70c4-4b44-83df-98db8f19b263",
+  "path": "anonyflow-automation",
+  "path_key": "anonyflow-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/anonyflow-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0049d15c-4651-4f34-afa5-8f9df7c262cf",
+  "path": "files-com-automation",
+  "path_key": "files-com-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/files-com-automation",
+    "branch": null
+  }
+}

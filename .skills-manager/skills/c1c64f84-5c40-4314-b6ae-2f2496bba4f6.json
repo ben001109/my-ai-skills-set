@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c1c64f84-5c40-4314-b6ae-2f2496bba4f6",
+  "path": "exist-automation",
+  "path_key": "exist-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/exist-automation",
+    "branch": null
+  }
+}

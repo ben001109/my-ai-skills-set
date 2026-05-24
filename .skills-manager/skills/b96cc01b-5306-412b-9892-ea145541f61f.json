@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b96cc01b-5306-412b-9892-ea145541f61f",
+  "path": "anthropic_administrator-automation",
+  "path_key": "anthropic_administrator-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/anthropic_administrator-automation",
+    "branch": null
+  }
+}

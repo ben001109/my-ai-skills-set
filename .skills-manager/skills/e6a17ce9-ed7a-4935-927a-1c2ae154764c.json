@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e6a17ce9-ed7a-4935-927a-1c2ae154764c",
+  "path": "dictionary-api-automation",
+  "path_key": "dictionary-api-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/dictionary-api-automation",
+    "branch": null
+  }
+}

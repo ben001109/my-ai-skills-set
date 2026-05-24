@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "71954c6a-bc85-4cd0-8193-bd1d14949a39",
+  "path": "booqable-automation",
+  "path_key": "booqable-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/booqable-automation",
+    "branch": null
+  }
+}

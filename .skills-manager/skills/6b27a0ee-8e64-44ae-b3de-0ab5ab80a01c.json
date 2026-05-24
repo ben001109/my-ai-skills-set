@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6b27a0ee-8e64-44ae-b3de-0ab5ab80a01c",
+  "path": "canvas-design",
+  "path_key": "canvas-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "canvas-design",
+    "branch": null
+  }
+}

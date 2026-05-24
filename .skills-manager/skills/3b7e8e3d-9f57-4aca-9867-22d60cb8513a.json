@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3b7e8e3d-9f57-4aca-9867-22d60cb8513a",
+  "path": "calendarhero-automation",
+  "path_key": "calendarhero-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/calendarhero-automation",
+    "branch": null
+  }
+}

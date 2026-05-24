@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c4f7ae60-7b24-40ef-b318-025d1a5bd4c1",
+  "path": "benzinga-automation",
+  "path_key": "benzinga-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/benzinga-automation",
+    "branch": null
+  }
+}

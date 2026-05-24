@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d931b43e-6a47-498a-8500-1b2097188810",
+  "path": "gender-api-automation",
+  "path_key": "gender-api-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/gender-api-automation",
+    "branch": null
+  }
+}

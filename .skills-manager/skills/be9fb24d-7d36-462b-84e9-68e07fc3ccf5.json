@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "be9fb24d-7d36-462b-84e9-68e07fc3ccf5",
+  "path": "emaillistverify-automation",
+  "path_key": "emaillistverify-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/emaillistverify-automation",
+    "branch": null
+  }
+}

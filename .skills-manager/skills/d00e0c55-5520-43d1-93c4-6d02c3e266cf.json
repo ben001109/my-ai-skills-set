@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d00e0c55-5520-43d1-93c4-6d02c3e266cf",
+  "path": "coinranking-automation",
+  "path_key": "coinranking-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/coinranking-automation",
+    "branch": null
+  }
+}

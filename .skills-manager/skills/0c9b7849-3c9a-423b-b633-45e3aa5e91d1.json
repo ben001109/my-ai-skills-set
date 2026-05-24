@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0c9b7849-3c9a-423b-b633-45e3aa5e91d1",
+  "path": "Capsule CRM Automation",
+  "path_key": "capsule crm automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/capsule-crm-automation",
+    "branch": null
+  }
+}

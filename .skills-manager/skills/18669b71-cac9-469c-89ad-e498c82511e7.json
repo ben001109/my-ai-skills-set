@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "18669b71-cac9-469c-89ad-e498c82511e7",
+  "path": "api2pdf-automation",
+  "path_key": "api2pdf-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/api2pdf-automation",
+    "branch": null
+  }
+}

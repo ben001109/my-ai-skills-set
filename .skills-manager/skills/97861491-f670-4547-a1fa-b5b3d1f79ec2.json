@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "97861491-f670-4547-a1fa-b5b3d1f79ec2",
+  "path": "dromo-automation",
+  "path_key": "dromo-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/dromo-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f73c017d-5976-4dba-bf05-e2c14d691bb9",
+  "path": "gatherup-automation",
+  "path_key": "gatherup-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/gatherup-automation",
+    "branch": null
+  }
+}

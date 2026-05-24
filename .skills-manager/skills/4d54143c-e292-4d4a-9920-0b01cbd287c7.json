@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4d54143c-e292-4d4a-9920-0b01cbd287c7",
+  "path": "ayrshare-automation",
+  "path_key": "ayrshare-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/ayrshare-automation",
+    "branch": null
+  }
+}

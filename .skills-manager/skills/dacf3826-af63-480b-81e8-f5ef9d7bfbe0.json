@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dacf3826-af63-480b-81e8-f5ef9d7bfbe0",
+  "path": "fingertip-automation",
+  "path_key": "fingertip-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/fingertip-automation",
+    "branch": null
+  }
+}

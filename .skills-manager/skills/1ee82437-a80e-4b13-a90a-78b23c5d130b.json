@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1ee82437-a80e-4b13-a90a-78b23c5d130b",
+  "path": "Dynamics 365 Automation",
+  "path_key": "dynamics 365 automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/dynamics365-automation",
+    "branch": null
+  }
+}

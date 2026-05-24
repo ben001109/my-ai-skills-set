@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5d593292-9176-40be-91e5-58a44147f012",
+  "path": "markdown-to-html",
+  "path_key": "markdown-to-html",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "github/awesome-copilot/markdown-to-html",
+    "subpath": "skills/markdown-to-html",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6e1a717a-1a92-4af0-bfd0-3dbf2c25576d",
+  "path": "bitwarden-automation",
+  "path_key": "bitwarden-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/bitwarden-automation",
+    "branch": null
+  }
+}

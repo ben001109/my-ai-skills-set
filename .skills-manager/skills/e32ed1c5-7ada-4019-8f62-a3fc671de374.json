@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e32ed1c5-7ada-4019-8f62-a3fc671de374",
+  "path": "chaser-automation",
+  "path_key": "chaser-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/chaser-automation",
+    "branch": null
+  }
+}

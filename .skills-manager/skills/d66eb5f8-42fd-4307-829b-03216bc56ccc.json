@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d66eb5f8-42fd-4307-829b-03216bc56ccc",
+  "path": "alpha-vantage-automation",
+  "path_key": "alpha-vantage-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/alpha-vantage-automation",
+    "branch": null
+  }
+}

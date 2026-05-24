@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ce5f262a-7b25-4e81-926b-7248995f3ee9",
+  "path": "beeminder-automation",
+  "path_key": "beeminder-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/beeminder-automation",
+    "branch": null
+  }
+}

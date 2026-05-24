@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5910d77f-32ca-46db-b96f-2e593814342a",
+  "path": "eversign-automation",
+  "path_key": "eversign-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/eversign-automation",
+    "branch": null
+  }
+}

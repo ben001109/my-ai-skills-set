@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2e91f325-5896-49d3-bf2e-2c1e15e3b2a1",
+  "path": "fullenrich-automation",
+  "path_key": "fullenrich-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/fullenrich-automation",
+    "branch": null
+  }
+}

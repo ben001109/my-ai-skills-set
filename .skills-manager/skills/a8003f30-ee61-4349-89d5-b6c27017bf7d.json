@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a8003f30-ee61-4349-89d5-b6c27017bf7d",
+  "path": "botbaba-automation",
+  "path_key": "botbaba-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/botbaba-automation",
+    "branch": null
+  }
+}

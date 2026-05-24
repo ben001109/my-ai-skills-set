@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c8337152-4435-4626-838b-be7cae5c9665",
+  "path": "control-d-automation",
+  "path_key": "control-d-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/control-d-automation",
+    "branch": null
+  }
+}

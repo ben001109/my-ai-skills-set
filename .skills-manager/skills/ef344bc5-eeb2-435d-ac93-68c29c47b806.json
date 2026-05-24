@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ef344bc5-eeb2-435d-ac93-68c29c47b806",
+  "path": "cloudflare-automation",
+  "path_key": "cloudflare-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/cloudflare-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "47b4e217-126c-4c52-9923-fc7130db3c20",
+  "path": "Braintree Automation",
+  "path_key": "braintree automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/braintree-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6a544b2c-7086-473a-8375-7e6ac42f3fcb",
+  "path": "fillout_forms-automation",
+  "path_key": "fillout_forms-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/fillout_forms-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b997d386-9c32-4476-93ce-46cc504e515a",
+  "path": "demio-automation",
+  "path_key": "demio-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/demio-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "be39191c-f82c-4fb0-9bc6-320f44de66f2",
+  "path": "canny-automation",
+  "path_key": "canny-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/canny-automation",
+    "branch": null
+  }
+}

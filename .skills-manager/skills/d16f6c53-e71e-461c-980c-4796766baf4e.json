@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d16f6c53-e71e-461c-980c-4796766baf4e",
+  "path": "d2lbrightspace-automation",
+  "path_key": "d2lbrightspace-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/d2lbrightspace-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0a088388-2805-4f79-890a-a22fe86fffcc",
+  "path": "battlenet-automation",
+  "path_key": "battlenet-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/battlenet-automation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "139b20de-af73-41df-be7f-6fc188a4d694",
+  "path": "folk-automation",
+  "path_key": "folk-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/folk-automation",
+    "branch": null
+  }
+}

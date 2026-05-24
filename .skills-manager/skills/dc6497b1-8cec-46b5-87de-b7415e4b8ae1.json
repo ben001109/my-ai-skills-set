@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dc6497b1-8cec-46b5-87de-b7415e4b8ae1",
+  "path": "boldsign-automation",
+  "path_key": "boldsign-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/boldsign-automation",
+    "branch": null
+  }
+}

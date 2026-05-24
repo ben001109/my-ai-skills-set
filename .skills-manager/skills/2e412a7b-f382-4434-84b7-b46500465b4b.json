@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2e412a7b-f382-4434-84b7-b46500465b4b",
+  "path": "ably-automation",
+  "path_key": "ably-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/ably-automation",
+    "branch": null
+  }
+}

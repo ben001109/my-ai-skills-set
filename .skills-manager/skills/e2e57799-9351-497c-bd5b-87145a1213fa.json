@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e2e57799-9351-497c-bd5b-87145a1213fa",
+  "path": "bookingmood-automation",
+  "path_key": "bookingmood-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "subpath": "composio-skills/bookingmood-automation",
+    "branch": null
+  }
+}
